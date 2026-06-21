@@ -1,12 +1,13 @@
 "use client";
 
 import { motion } from "framer-motion";
+import type { CSSProperties } from "react";
 
 export default function AboutPage() {
   return (
     <div style={{ background: "#ffffff", color: "#111" }}>
 
-      {/* 🔥 HEADER (ADDED) */}
+      {/* HEADER */}
       <section style={header}>
         <h1 style={{ fontSize: "42px" }}>About Us</h1>
         <div style={line} />
@@ -18,14 +19,14 @@ export default function AboutPage() {
       <div style={{ padding: "60px 20px" }}>
         <div style={{ maxWidth: "1150px", margin: "auto" }}>
 
-          {/* 🔥 ABOUT SECTION */}
+          {/* ABOUT SECTION */}
           <div
             style={{
               display: "grid",
               gridTemplateColumns: "repeat(auto-fit,minmax(280px,1fr))",
               gap: "40px",
               alignItems: "center",
-              marginBottom: "80px"
+              marginBottom: "80px",
             }}
           >
             <motion.div whileHover={{ scale: 1.02 }}>
@@ -42,7 +43,7 @@ export default function AboutPage() {
             </motion.div>
 
             <div>
-              <p style={{ fontWeight: "600", fontSize: "18px" }}>
+              <p style={{ fontWeight: 600, fontSize: "18px" }}>
                 Where precision meets purpose, ShivX Industries builds the tools that keep industry running.
               </p>
 
@@ -56,7 +57,7 @@ export default function AboutPage() {
             </div>
           </div>
 
-          {/* 🔥 FOUNDER SECTION */}
+          {/* FOUNDER SECTION */}
           <div
             style={{
               background: "#1a1a1a",
@@ -69,7 +70,6 @@ export default function AboutPage() {
               alignItems: "center",
             }}
           >
-
             {/* IMAGE */}
             <div
               style={{
@@ -95,7 +95,7 @@ export default function AboutPage() {
                 <div style={overlay}>
                   Shivam <br />
                   <span style={{ color: "#ff4d00", fontSize: "12px" }}>
-                    Founder & Owner
+                    Founder &amp; Owner
                   </span>
                 </div>
               </div>
@@ -115,7 +115,6 @@ export default function AboutPage() {
                 He holds a B.Tech engineering degree and has a genuine passion for machines and manufacturing. The same focus and discipline he brings to his personal fitness is what he brings to every single order at ShivX Industries — because good work requires both skill and dedication.
               </p>
             </div>
-
           </div>
 
         </div>
@@ -124,28 +123,28 @@ export default function AboutPage() {
   );
 }
 
-/* 🔥 HEADER STYLE */
-const header = {
+/* HEADER STYLE */
+const header: CSSProperties = {
   background: "#0a0a0a",
   color: "#fff",
   padding: "90px 20px",
-  textAlign: "center"
+  textAlign: "center",
 };
 
-const line = {
+const line: CSSProperties = {
   width: "60px",
   height: "2px",
   background: "#ff4d00",
-  margin: "15px auto"
+  margin: "15px auto",
 };
 
-/* 🔥 OVERLAY */
-const overlay = {
+/* OVERLAY */
+const overlay: CSSProperties = {
   position: "absolute",
   bottom: "15px",
   left: "15px",
   background: "rgba(0,0,0,0.85)",
   color: "#fff",
   padding: "8px 12px",
-  borderRadius: "6px"
+  borderRadius: "6px",
 };
